@@ -1,0 +1,8 @@
+
+streamlit
+pandas
+numpy
+requests
+sentence-transformers
+google-generativeai
+xgboost
